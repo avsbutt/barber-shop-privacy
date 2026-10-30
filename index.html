@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barber Shop Privacy Policy</title>
+<meta name="description" content="Privacy policy and account deletion for the Barber Shop app.">
+<style>
+  :root {
+    --bg: #F1F0EE;
+    --card: #FFFFFF;
+    --ink: #1E1E1E;
+    --muted: #5F5F5F;
+    --accent: #E8650F;
+    --line: #E2E0DC;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121212;
+      --card: #1E1E1E;
+      --ink: #F2F2F2;
+      --muted: #B5B5B5;
+      --accent: #F07A2A;
+      --line: #333333;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+  header { border-bottom: 4px solid var(--accent); padding-bottom: 12px; margin-bottom: 20px; }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  h2 { font-size: 20px; margin: 28px 0 8px; }
+  p, li { color: var(--ink); }
+  .muted { color: var(--muted); font-size: 14px; }
+  nav a { color: var(--accent); font-weight: 700; margin-right: 16px; }
+  section.card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 8px 20px 20px;
+    margin-bottom: 24px;
+  }
+  .delete {
+    border-left: 6px solid #C23B32;
+  }
+  [lang="ur"] {
+    direction: rtl;
+    text-align: right;
+    font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", system-ui, sans-serif;
+    line-height: 2;
+  }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Barber Shop: Privacy Policy</h1>
+    <p class="muted">Effective date: 30 October 2026 · Developer: Awais · Contact: <a href="mailto:avsbut@gmail.com">avsbut@gmail.com</a></p>
+    <nav><a href="#english">English</a><a href="#delete">Delete account</a><a href="#urdu">اردو</a></nav>
+  </header>
+
+  <section class="card" id="english">
+    <h2>About the app</h2>
+    <p>Barber Shop is a free app that helps a barber shop owner record sales, services, barbers, customers and money owed (Pay later). This policy explains what the app stores and how you can delete it.</p>
+
+    <h2>What the app stores</h2>
+    <ul>
+      <li><strong>Your login:</strong> your phone number, your password and a recovery question with your answer. The password and the answer are never stored as plain text. On the phone they are kept as a one-way hash, and in the cloud the password is handled by Google Firebase Authentication.</li>
+      <li><strong>Your shop's records:</strong> shop name, barber names, services and prices, customer names and phone numbers, sales, tips and Pay later payments.</li>
+      <li><strong>App settings</strong> (language and light or dark look) stay only on your phone.</li>
+    </ul>
+    <p>The app does <strong>not</strong> collect your location, contacts, photos, camera, microphone or device identifiers. It has no ads and no analytics or tracking.</p>
+
+    <h2>Where it is stored</h2>
+    <p>Everything is saved on your phone first, so the app works without internet. When the phone is online, a copy is saved in Google Firebase (Firestore and Authentication) so you can restore your shop on a new phone. Data is sent over an encrypted (HTTPS) connection. Security rules allow only your own login to read or change your shop's data.</p>
+
+    <h2>How the data is used</h2>
+    <p>Only to run the app for you: to show your sales and reports, and to back up and restore your shop. We do not sell your data, use it for advertising, or share it with anyone. Google Firebase stores it for us as a service provider.</p>
+
+    <h2>WhatsApp reminders</h2>
+    <p>If you tap "WhatsApp reminder", the app opens WhatsApp on your phone with a message already typed. Nothing is sent unless you press Send in WhatsApp. WhatsApp's own privacy policy applies to messages you send there.</p>
+
+    <h2>Your customers' information</h2>
+    <p>Customer names and phone numbers are entered by the shop owner and are visible only to that shop's login. If you are a customer and want your details removed, ask the shop owner, who can delete them in the app, or contact us at the email above.</p>
+
+    <h2>How long data is kept</h2>
+    <p>Your data is kept until you delete it or delete your account. Deleting a sale, customer or barber in the app removes it from the cloud copy the next time the phone is online.</p>
+
+    <h2>Children</h2>
+    <p>The app is a business tool for shop owners and is not meant for children under 13.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+  </section>
+
+  <section class="card delete" id="delete">
+    <h2>Delete your account and data</h2>
+    <p><strong>In the app:</strong> open the app, go to <strong>Manage</strong>, tap the red <strong>Delete account</strong> button at the bottom, type your password and tap <strong>Delete forever</strong>. This needs internet.</p>
+    <p>This permanently deletes, straight away:</p>
+    <ul>
+      <li>your login (phone number, password and recovery login),</li>
+      <li>your shop's cloud copy: shop name, barbers, services, customers, sales and payments,</li>
+      <li>all of your shop's data on that phone.</li>
+    </ul>
+    <p><strong>Without the app</strong> (for example, if you lost your phone): email <a href="mailto:avsbut@gmail.com?subject=Delete%20my%20Barber%20Shop%20account">avsbut@gmail.com</a> with the subject "Delete my Barber Shop account" from a contact we can verify, and include the phone number you signed up with. We will delete the same data within 30 days and reply to confirm. Nothing is kept after deletion, except that copies in Google's backup systems are removed on Google's own schedule.</p>
+  </section>
+
+  <section class="card" id="urdu" lang="ur">
+    <h2>رازداری کی پالیسی (اردو)</h2>
+    <p>باربر شاپ ایک مفت ایپ ہے جو دکان کے مالک کو سیلز، سروسز، باربرز، گاہکوں اور باقی رقم (بعد میں ادائیگی) کا حساب رکھنے میں مدد دیتی ہے۔</p>
+
+    <h2>ایپ کیا محفوظ کرتی ہے</h2>
+    <ul>
+      <li><strong>آپ کا لاگ اِن:</strong> فون نمبر، پاس ورڈ اور ریکوری سوال کا جواب۔ پاس ورڈ اور جواب کبھی سادہ حالت میں محفوظ نہیں ہوتے۔</li>
+      <li><strong>دکان کا ریکارڈ:</strong> دکان کا نام، باربرز کے نام، سروسز اور قیمتیں، گاہکوں کے نام اور فون نمبر، سیلز، ٹپ اور بعد میں وصول شدہ رقم۔</li>
+      <li>زبان اور ڈارک/لائٹ سیٹنگ صرف آپ کے فون پر رہتی ہے۔</li>
+    </ul>
+    <p>ایپ آپ کی لوکیشن، کانٹیکٹس، تصاویر، کیمرا یا مائیک استعمال نہیں کرتی۔ اس میں کوئی اشتہار یا ٹریکنگ نہیں۔</p>
+
+    <h2>ڈیٹا کہاں رہتا ہے</h2>
+    <p>سب کچھ پہلے آپ کے فون پر محفوظ ہوتا ہے۔ انٹرنیٹ ہونے پر اس کی کاپی گوگل فائربیس پر محفوظ ہوتی ہے تاکہ نئے فون پر دکان واپس آ سکے۔ ڈیٹا محفوظ (HTTPS) کنکشن سے جاتا ہے اور صرف آپ کا لاگ اِن اسے دیکھ یا بدل سکتا ہے۔</p>
+
+    <h2>ڈیٹا کا استعمال</h2>
+    <p>صرف ایپ چلانے کے لیے۔ ہم آپ کا ڈیٹا نہ بیچتے ہیں، نہ اشتہار کے لیے استعمال کرتے ہیں اور نہ کسی کو دیتے ہیں۔</p>
+
+    <h2>واٹس ایپ یاد دہانی</h2>
+    <p>"واٹس ایپ یاد دہانی" دبانے پر واٹس ایپ میں پیغام لکھا ہوا کھلتا ہے۔ جب تک آپ خود Send نہ دبائیں، کچھ نہیں بھیجا جاتا۔</p>
+
+    <h2>اکاؤنٹ اور ڈیٹا ختم کرنا</h2>
+    <p><strong>ایپ میں:</strong> مینیج میں جائیں، نیچے سرخ بٹن <strong>اکاؤنٹ ختم کریں</strong> دبائیں، پاس ورڈ لکھیں اور <strong>ہمیشہ کے لیے ختم کریں</strong> دبائیں۔ اس سے آپ کا لاگ اِن، کلاؤڈ میں دکان کا سارا ڈیٹا اور فون پر موجود ڈیٹا فوراً ہمیشہ کے لیے ختم ہو جاتا ہے۔ اس کے لیے انٹرنیٹ چاہیے۔</p>
+    <p><strong>ایپ کے بغیر:</strong> <a href="mailto:avsbut@gmail.com?subject=Delete%20my%20Barber%20Shop%20account">avsbut@gmail.com</a> پر اپنا سائن اپ والا فون نمبر لکھ کر ای میل کریں۔ ہم 30 دن کے اندر ڈیٹا ختم کر کے آپ کو بتا دیں گے۔</p>
+
+    <h2>بچے</h2>
+    <p>یہ ایپ دکان کے مالکان کے لیے ہے، 13 سال سے کم عمر بچوں کے لیے نہیں۔</p>
+
+    <p class="muted">رابطہ: <a href="mailto:avsbut@gmail.com">avsbut@gmail.com</a></p>
+  </section>
+</main>
+</body>
+</html>
